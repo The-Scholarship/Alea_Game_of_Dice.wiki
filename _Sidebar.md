@@ -3,6 +3,7 @@
 ### Historical context
 - [Alfonso X and His court](01-Alfonso-X-and-His-court)
 - [El Libro de los Juegos](01-El-Libro-de-los-Juegos)
+- [How dice were made](01-How-dice-were-made)
 
 ### Game rules
 - [Mayores](02-Mayores)
@@ -13,5 +14,6 @@
 
 ### Sources and references
 - [Books](05-book-sources)
+- [Website](05-web-sources)
 
 
