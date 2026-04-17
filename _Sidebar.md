@@ -4,6 +4,7 @@
 - [Alfonso X and His court](01-Alfonso-X-and-His-court)
 - [El Libro de los Juegos](01-El-Libro-de-los-Juegos)
 - [How dice were made](01-How-dice-were-made)
+- [Who and where](01-Who-and-where)
 
 ### Game rules
 - [Mayores](02-Mayores)
