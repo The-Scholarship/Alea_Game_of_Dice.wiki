@@ -8,7 +8,7 @@ This game is meant for 2 players with 3 six-sided dice.
 2. The pip values are summed.
 3. The player with the highest total score wins the stakes. If the totals are equal, the roll is a tie and must be recast.
 
-## Exemple
+## Example
 
 **Player 1 rolls:**<br>
 <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dice-3.svg" width="30" align="center"> + 
