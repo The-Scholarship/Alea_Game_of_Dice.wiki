@@ -10,6 +10,9 @@
 - [Mayores](02-Mayores)
 - [Tanto en uno como en dos](02-Tanto-en-uno-como-en-dos)
 
+### Models 
+- [Dice models](03-Dice-models)
+
 ### Devlog
 - [Devlog #1 : Functional gameplay concept](04-Functional-gameplay-concept)
 

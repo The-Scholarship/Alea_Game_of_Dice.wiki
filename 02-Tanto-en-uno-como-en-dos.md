@@ -1,8 +1,7 @@
 # Tanto en uno como en dos
+This page explains the rules of the game "Tanto en uno como en dos" (As much in one as in two), which is one of the traditional dice games documented in Alfonso X's "Libro de los juegos". In this game, victory depends on a specific mathematical combination rather than the highest total sum.
 
-Tanto en uno como en dos (As much in one as in two) is another traditional dice game documented in Alfonso X's "Libro de los juegos". Victory depends on a specific mathematical combination rather than the highest total sum.
-
-#### Rules
+## Rules
 
 This game is meant for 2 players with 3 six-sided dice.
 
@@ -10,7 +9,7 @@ This game is meant for 2 players with 3 six-sided dice.
 2. To win, a player must roll a combination where the pip value of one die exactly equals the sum of the other two dice (e.g., rolling a 5, a 3, and a 2, because 3 + 2 = 5).
 3. If both players roll a winning combination, the player with the highest matching number wins (e.g., a 6 made of 4+2 beats a 5 made of 3+2). If neither player rolls a valid combination, the dice are recast.
 
-#### Exemple
+## Example
 
 **Player 1 rolls:**<br>
 <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dice-6.svg" width="30" align="center"> |

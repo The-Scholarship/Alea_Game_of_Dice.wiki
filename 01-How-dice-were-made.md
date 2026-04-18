@@ -1,5 +1,7 @@
 # How dice were made
 
+This page is to explain how dice were made in the 13th century, and to show the different materials that were used.
+
 ## Materials
 
 The manuscript "Libro de los Juego" notes that dice could be made of :
